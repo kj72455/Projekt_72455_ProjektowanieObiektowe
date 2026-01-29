@@ -1,0 +1,4 @@
+
+1;Rio;7200;Brazylia;2026-06-18;2026-06-23
+2;Wyspa Majorka;2000;Hiszpania;2026-06-13;2026-06-17
+3;Kolumijskie sny;7100;Kolumbia;2026-05-12;2026-05-17

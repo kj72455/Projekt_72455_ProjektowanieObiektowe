@@ -1,0 +1,4 @@
+1;1;Michal Mrowka;Wyspa Majorka;2;Opłacona
+2;2;Konrad Lis;Wyspa Majorka;2;Opłacona
+3;3;Janna Joanna;Kolumijskie sny;3;Opłacona
+4;4;Grzegorz Muller;Kolumijskie sny;3;Opłacona

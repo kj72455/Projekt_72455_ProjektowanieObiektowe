@@ -1,0 +1,7 @@
+C:\Users\konra\source\repos\BiuroPodrozy\BiuroPodrozy\bin\Debug\BiuroPodrozy.exe.config
+C:\Users\konra\source\repos\BiuroPodrozy\BiuroPodrozy\bin\Debug\BiuroPodrozy.exe
+C:\Users\konra\source\repos\BiuroPodrozy\BiuroPodrozy\bin\Debug\BiuroPodrozy.pdb
+C:\Users\konra\source\repos\BiuroPodrozy\BiuroPodrozy\obj\Debug\BiuroPodrozy.csproj.AssemblyReference.cache
+C:\Users\konra\source\repos\BiuroPodrozy\BiuroPodrozy\obj\Debug\BiuroPodrozy.csproj.CoreCompileInputs.cache
+C:\Users\konra\source\repos\BiuroPodrozy\BiuroPodrozy\obj\Debug\BiuroPodrozy.exe
+C:\Users\konra\source\repos\BiuroPodrozy\BiuroPodrozy\obj\Debug\BiuroPodrozy.pdb
